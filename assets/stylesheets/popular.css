@@ -1,0 +1,58 @@
+.pop-card {
+  background: rgba(221, 199, 187, 1);
+  box-shadow: 0px 4px 30px 0px rgba(43, 27, 18, 0.12);
+  max-width: 350px;
+  width: 100%;
+  border-radius: 15px;
+  /* height: 700px; */
+}
+.pop-card-title {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  /* leading-trim: NONE; */
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.pop-card-subs {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.pop-img {
+  height: 300px;
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  background-position: center;
+  background-image: url("/assets/images/popular/Mask group.png");
+}
+
+.signup-btn {
+  width: 120px;
+  height: 50px;
+  background: rgba(43, 27, 18, 1);
+  color: rgba(255, 255, 255, 1);
+  font-weight: 600;
+  border-radius: 3px;
+}
+@media (max-width: 997px) {
+  .pop-card-subs {
+    font-size: 15px;
+    line-height: 0;
+    margin-block-start: 0;
+    margin-block-end: 0;
+  }
+  .pop-card-title {
+    font-size: 16px;
+  }
+}

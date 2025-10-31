@@ -1,0 +1,31 @@
+footer {
+  background: rgba(221, 199, 187, 1);
+}
+.footer-sub-section {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-first {
+  width: 200px;
+}
+
+.sub-footer {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+
+.main-footer {
+  font-family: Montserrat;
+  font-weight: 900;
+  font-style: Bold;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}

@@ -1,0 +1,15 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  color: rgba(79, 53, 39, 1);
+}
+
+.dfc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  gap: 100px;
+  margin-bottom: 150px;
+}

@@ -1,0 +1,68 @@
+.us-section {
+  gap: 30px;
+}
+.us-main-text {
+  font-family: "Montserrat", sans-serif;
+
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 40px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.us-sub-text {
+  font-family: "Montserrat", sans-serif;
+
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.us-card {
+  background: rgba(221, 199, 187, 1);
+  border-radius: 15px;
+  max-width: 100%;
+  width: 250px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.us-img {
+  padding: 7px;
+  width: 35%;
+  border-radius: 7px;
+  background: rgba(251, 245, 241, 1);
+}
+.us-card-p1 {
+  font-family: "Montserrat", sans-serif;
+
+  /* font-family: Montserrat; */
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  /* leading-trim: NONE; */
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 0;
+}
+.us-card-p2 {
+  font-family: Montserrat;
+  /* margin: 0; */
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  /* leading-trim: NONE; */
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+@media (max-width: 997px) {
+  .us-main-text {
+    font-size: 30px;
+  }
+}

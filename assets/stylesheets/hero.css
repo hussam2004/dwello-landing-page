@@ -1,0 +1,85 @@
+.hero-section {
+  width: 100%;
+  height: 100vh;
+  gap: 50px;
+  /* padding: 50px; */
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+.hero-section button {
+  width: 160px;
+  height: 50px;
+  font-family: "poopins", sans-serif;
+}
+
+.hero-image {
+  width: 100%;
+  transform: scale(1.5);
+}
+
+.main-hero {
+  font-size: 60px;
+  font-weight: 700;
+  font-family: "poppins", sans-serif;
+  line-height: 80px;
+}
+
+.sub-hero {
+  color: rgba(128, 128, 128, 1);
+  width: 70%;
+  font-family: "Inter", sans-serif;
+}
+
+.hero-left {
+  max-width: 40%;
+  width: 100%;
+}
+.hero-right {
+  max-width: 40%;
+  width: 100%;
+}
+.ourservices-hero {
+  margin-bottom: 3px;
+  border-bottom: 3px solid rgba(176, 0, 0, 1);
+}
+
+.nav-div {
+  font-weight: 500;
+  font-family: "poppins", sans-serif;
+}
+.btn-danger {
+  background-color: #b00000;
+}
+.btn-outline-danger {
+  border-color: #b00000;
+  color: #b00000;
+}
+.btn-outline-danger:hover {
+  background-color: #bb2d3b;
+}
+
+@media (max-width: 992px) {
+  .hero-left {
+    max-width: 100%;
+  }
+  .nav-group {
+    width: 100%;
+  }
+  .hero-section {
+    padding: 10px;
+  }
+  .main-hero {
+    font-size: 30px;
+    line-height: 50px;
+  }
+  section {
+    height: auto;
+  }
+  .sub-hero {
+    width: 100%;
+  }
+  .hero-section button {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+}

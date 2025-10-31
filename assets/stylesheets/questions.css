@@ -1,0 +1,15 @@
+.q-main {
+  font-family: Montserrat;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 40px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+@media (max-width: 997px) {
+  .q-main {
+    font-size: 30px;
+  }
+}
